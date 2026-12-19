@@ -15,8 +15,8 @@
     "@noble/curves": "^2.5.0",
     "@noble/hashes": "^2.4.0",
     "@run402/nwc": "^0.1.0",
-    "@run402/sdk": "^4.167.0",
-    "@scure/base": "^2.4.0"
+    "@run402/sdk": "^4.168.0",
+    "@scure/base": "^2.5.1"
   },
   "license": "MIT",
   "devDependencies": {
